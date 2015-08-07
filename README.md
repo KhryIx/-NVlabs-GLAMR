@@ -114,7 +114,7 @@ ${GLAMR_ROOT}
 ```
   
  
-# Evaluation
+# Evaluation 
 First, run GLAMR on the test set of the dataset you want to evaluate. For example, to run GLAMR on the 3DPW test set:
 ```
 python global_recon/run_dataset.py --dataset 3dpw --cfg glamr_3dpw --out_dir out/3dpw
