@@ -108,6 +108,7 @@ We use three datasets: [AMASS](https://amass.is.tue.mpg.de/), [3DPW](https://vir
 ```    
 ${GLAMR_ROOT}   
 |-- datasets       
+|   |-- 3DPW            
 |   |-- amass        
 |   |-- H36M
 ```
