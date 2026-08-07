@@ -192,7 +192,7 @@ If you find our work useful in your research, please cite our paper [GLAMR](http
     booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
     year={2022}    
 } 
-```  
+```   
 
 # License 
 Please see the [license](LICENSE) for further details.
