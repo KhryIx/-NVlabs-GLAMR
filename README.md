@@ -113,7 +113,7 @@ ${GLAMR_ROOT}
 |   |-- H36M
 ```
  
-
+ 
 # Evaluation
 First, run GLAMR on the test set of the dataset you want to evaluate. For example, to run GLAMR on the 3DPW test set:
 ```
