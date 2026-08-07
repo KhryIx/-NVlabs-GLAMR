@@ -194,6 +194,6 @@ If you find our work useful in your research, please cite our paper [GLAMR](http
 }
 ```
 
-# License
+# License 
 Please see the [license](LICENSE) for further details.
-      
+       s
