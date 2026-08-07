@@ -191,7 +191,7 @@ If you find our work useful in your research, please cite our paper [GLAMR](http
     author={Yuan, Ye and Iqbal, Umar and Molchanov, Pavlo and Kitani, Kris and Kautz, Jan},
     booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
     year={2022}    
-}
+} 
 ```  
 
 # License 
