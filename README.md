@@ -190,7 +190,7 @@ If you find our work useful in your research, please cite our paper [GLAMR](http
     title={GLAMR: Global Occlusion-Aware Human Mesh Recovery with Dynamic Cameras},
     author={Yuan, Ye and Iqbal, Umar and Molchanov, Pavlo and Kitani, Kris and Kautz, Jan},
     booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-    year={2022}   
+    year={2022}    
 }
 ```  
 
