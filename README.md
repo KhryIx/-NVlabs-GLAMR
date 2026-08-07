@@ -107,8 +107,7 @@ This will output results to `out/glamr_static_multi/basketball`. Results videos 
 We use three datasets: [AMASS](https://amass.is.tue.mpg.de/), [3DPW](https://virtualhumans.mpi-inf.mpg.de/3DPW/), and Dynamic [Human3.6M](http://vision.imar.ro/human3.6m). Please download them from the official website and place them in the `dataset` folder with the following structure:
 ```    
 ${GLAMR_ROOT}   
-|-- datasets      
-|   |-- 3DPW            
+|-- datasets       
 |   |-- amass        
 |   |-- H36M
 ```
